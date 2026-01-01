@@ -50,6 +50,16 @@ Toggles "Do Not Disturb" mode on KDE Plasma.
 **Usage:**
 Silences notifications instantly.
 
+### lizard.sh
+**Description:**
+Plays a custom sound effect (e.g., "Lizard") using `paplay`.
+
+**Configuration:**
+Edit the script to point to the actual location of your sound file (default: `/home/ritz/Music/lizard.mp3`).
+
+**Usage:**
+Funny soundboard button.
+
 ---
 
 ## How to Use with StreamDeck UI
